@@ -1,2 +1,1 @@
-# ideven85.github.io
-my-portfoli
+# My Portfolio of Projects
